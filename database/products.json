@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Gada Smart LED TV 43\"",
+    "description": "4K Ultra HD, Dolby Audio, Voice Remote",
+    "price": 28999,
+    "oldPrice": 35999,
+    "icon": "fa-tv",
+    "stock": 8
+  },
+  {
+    "id": 2,
+    "name": "Bhide's Choice Mixer Grinder",
+    "description": "750W, 3 jars, 2 year warranty",
+    "price": 3499,
+    "oldPrice": 4999,
+    "icon": "fa-blender",
+    "stock": 24
+  },
+  {
+    "id": 3,
+    "name": "Sundar Air Purifier",
+    "description": "HEPA filter, removes 99% pollutants",
+    "price": 12499,
+    "oldPrice": 18999,
+    "icon": "fa-wind",
+    "stock": 8
+  },
+  {
+    "id": 4,
+    "name": "Tapu Sena Gaming Headset",
+    "description": "7.1 Surround, RGB Lights, Noise Isolating",
+    "price": 2599,
+    "oldPrice": 3999,
+    "icon": "fa-headphones",
+    "stock": 40
+  },
+  {
+    "id": 5,
+    "name": "Jetha Power Bank 20000mAh",
+    "description": "Fast charging, dual output, LED indicator",
+    "price": 1899,
+    "oldPrice": 2999,
+    "icon": "fa-battery-full",
+    "stock": 50
+  },
+  {
+    "id": 6,
+    "name": "Gada Home Bluetooth Speaker",
+    "description": "20W bass, IPX7 waterproof, TWS",
+    "price": 3999,
+    "oldPrice": 5999,
+    "icon": "fa-music",
+    "stock": 30
+  }
+]

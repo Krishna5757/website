@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "date": "2026-05-14T12:15:24.059546",
+    "items": [
+      {
+        "product_id": 1,
+        "name": "Gada Smart LED TV 43\"",
+        "price": 28999,
+        "quantity": 2,
+        "icon": "fa-tv"
+      },
+      {
+        "product_id": 2,
+        "name": "Bhide's Choice Mixer Grinder",
+        "price": 3499,
+        "quantity": 1,
+        "icon": "fa-blender"
+      }
+    ],
+    "total": 61497,
+    "status": "confirmed"
+  }
+]
